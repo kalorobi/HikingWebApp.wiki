@@ -12,10 +12,6 @@ Az oldal kiszolgálása serverless megoldással.
 
 Adatbázis.
 
-### Sentry:
-
-Hiba követés, log.
-
 ### Maptiler:
 
 Egyedi térkép.
