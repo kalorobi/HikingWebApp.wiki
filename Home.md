@@ -1,4 +1,4 @@
-# Az ötlet
+## Az ötlet
 
 **A MÁTRA összes turistaútvonalát be akarom járni!**
 
